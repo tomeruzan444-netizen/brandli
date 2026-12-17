@@ -117,6 +117,9 @@ brandli/
 ├── websites-for-physiotherapists/    →  /websites-for-physiotherapists/
 ├── websites-for-zimmers/             →  /websites-for-zimmers/
 ├── websites-for-hotels/              →  /websites-for-hotels/
+├── websites-for-event-halls/      →  /websites-for-event-halls/
+├── websites-for-interior-designers/ →  /websites-for-interior-designers/
+├── websites-for-private-tutors/   →  /websites-for-private-tutors/
 ├── websites-for-business-consultants/ → /websites-for-business-consultants/
 ├── brochure-website/                 →  /brochure-website/
 ├── sales-website/                    →  /sales-website/
