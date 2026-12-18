@@ -40,6 +40,7 @@ const PAGES = [
   { f: 'websites-for-event-halls/index.html', url: '/websites-for-event-halls/', kw: 'בניית אתרים לאולמות אירועים', minLinks: 3 },
   { f: 'websites-for-interior-designers/index.html', url: '/websites-for-interior-designers/', kw: 'בניית אתרים למעצבי פנים', minLinks: 3 },
   { f: 'websites-for-private-tutors/index.html', url: '/websites-for-private-tutors/', kw: 'בניית אתרים למורים פרטיים', minLinks: 3 },
+  { f: 'websites-for-roof-waterproofing/index.html', url: '/websites-for-roof-waterproofing/', kw: 'בניית אתרים לחברות איטום גגות', minLinks: 3 },
   { f: 'ecommerce-websites/index.html', url: '/ecommerce-websites/', kw: 'בניית אתרי מסחר', minLinks: 3 },
   { f: 'business-automation/index.html', url: '/business-automation/', kw: 'אוטומציות לעסקים', minLinks: 3 },
   { f: 'crm-system/index.html', url: '/crm-system/', kw: 'בניית מערכת CRM לעסק', minLinks: 3 },
