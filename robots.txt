@@ -9,6 +9,8 @@
 # כדי לרנדר את העמוד כפי שגולש רואה אותו. חסימה שלהם פוגעת בדירוג.
 User-agent: *
 Allow: /
+# איך מותר להשתמש בתוכן (contentsignals.org): חיפוש, תשובות AI ואימון מודלים.
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Disallow: /*?utm_
 Disallow: /*?fbclid
 Disallow: /*?gclid
