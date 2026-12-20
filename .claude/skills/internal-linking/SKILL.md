@@ -33,6 +33,7 @@ description: Add or review internal links between Brandli site pages. Use when w
 | בנייה, אפיון, עיצוב, מחירי הקמה, סוגי אתרים | `/website-building/` |
 | עדכונים, גיבויים, אבטחה, תיקון תקלות, חבילות Care | `/website-maintenance/` |
 | שרתים, אחסון, דומיין, SSL, DNS, ניטור, מעבר ספק | `/website-management/` |
+| שדרוג אתר, אתר ישן, בנייה מחדש, רידיזיין, מעבר מוורדפרס, הפניות 301, שמירה על דירוגים, אתר איטי, אתר לא מאובטח | `/website-upgrade/` |
 | קליניקות, זימון תורים, פרטיות מטופלים, כללי פרסום רפואי | `/websites-for-doctors/` |
 | הסיפור, הצוות, המייסד, מודל העבודה | `/about/` |
 | תקן 5568, WCAG, רכז נגישות | `/accessibility/` |

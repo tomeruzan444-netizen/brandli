@@ -11,6 +11,7 @@ const PAGES = [
   { f: 'website-building/index.html',     url: '/website-building/',     kw: 'בניית אתרים',        minLinks: 3 },
   { f: 'website-maintenance/index.html',  url: '/website-maintenance/',  kw: 'תחזוקת אתרים',       minLinks: 3 },
   { f: 'website-management/index.html',   url: '/website-management/',   kw: 'ניהול אתרים',        minLinks: 3 },
+  { f: 'website-upgrade/index.html',      url: '/website-upgrade/',      kw: 'שדרוג אתרים',        minLinks: 3 },
   { f: 'websites-for-doctors/index.html', url: '/websites-for-doctors/', kw: 'בניית אתרים לרופאים', minLinks: 3 },
   { f: 'websites-for-cosmeticians/index.html', url: '/websites-for-cosmeticians/', kw: 'בניית אתר לקוסמטיקאיות', minLinks: 3 },
   { f: 'about/index.html',                url: '/about/',                kw: 'חברת בניית אתרים',  minLinks: 3 },

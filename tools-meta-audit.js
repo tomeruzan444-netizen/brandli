@@ -8,6 +8,7 @@ const PAGES = [
   { f: 'website-building/index.html',      url: '/website-building/',      kw: 'בניית אתרים' },
   { f: 'website-maintenance/index.html',   url: '/website-maintenance/',   kw: 'תחזוקת אתרים' },
   { f: 'website-management/index.html',    url: '/website-management/',    kw: 'ניהול אתרים' },
+  { f: 'website-upgrade/index.html',      url: '/website-upgrade/',      kw: 'שדרוג אתרים' },
   { f: 'websites-for-doctors/index.html',  url: '/websites-for-doctors/',  kw: 'בניית אתרים לרופאים' },
   { f: 'about/index.html',                 url: '/about/',                 kw: 'חברת בניית אתרים' },
   { f: 'contact/index.html',               url: '/contact/',               kw: 'צרו קשר' },

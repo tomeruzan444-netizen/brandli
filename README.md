@@ -95,6 +95,7 @@ brandli/
 ├── website-building/index.html       →  /website-building/        (#ai-seo, #plans)
 ├── website-maintenance/index.html    →  /website-maintenance/     (#security, #care-plans)
 ├── website-management/index.html     →  /website-management/      (#hosting)
+├── website-upgrade/index.html        →  /website-upgrade/
 ├── websites-for-doctors/index.html   →  /websites-for-doctors/    (#med-includes)
 ├── privacy-policy/index.html         →  /privacy-policy/
 ├── accessibility/index.html          →  /accessibility/
@@ -242,6 +243,7 @@ rewrite בצד השרת - כלומר תלות ב-Apache/nginx. בחרתי במב
 | `/website-building/` | בניית אתרים לעסקים |
 | `/website-maintenance/` | תחזוקת אתרים |
 | `/website-management/` | ניהול אתרים / אחסון מנוהל |
+| `/website-upgrade/` | שדרוג אתרים |
 | `/websites-for-doctors/` | בניית אתרים לרופאים |
 | `/about/` · `/contact/` | מותג (ברנדלי) |
 
