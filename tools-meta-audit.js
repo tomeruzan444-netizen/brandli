@@ -37,6 +37,7 @@ const PAGES = [
   { f: 'websites-for-private-tutors/index.html', url: '/websites-for-private-tutors/', kw: 'בניית אתרים למורים פרטיים' },
   { f: 'websites-for-roof-waterproofing/index.html', url: '/websites-for-roof-waterproofing/', kw: 'בניית אתרים לחברות איטום גגות' },
   { f: 'websites-for-mortgage-advisors/index.html', url: '/websites-for-mortgage-advisors/', kw: 'בניית אתר ליועצי משכנתאות' },
+  { f: 'websites-for-real-estate-agents/index.html', url: '/websites-for-real-estate-agents/', kw: 'בניית אתרים למתווכי נדל״ן' },
   { f: 'blog/index.html', url: '/blog/', kw: 'בלוג בניית אתרים' },
   { f: 'blog/first-screen-mobile/index.html', url: '/blog/first-screen-mobile/', kw: 'המסך הראשון באתר' },
   { f: 'blog/hebrew-tokens/index.html', url: '/blog/hebrew-tokens/', kw: 'טוקנים בעברית' },
